@@ -1,0 +1,64 @@
+#:kivy 2.3.0
+
+<BoasVindasScreen>:
+    BoxLayout:
+        orientation: "vertical"
+        padding: 30
+        spacing: 20
+
+        # Cabeçalho
+        Label:
+            text: "Bem-vindo ao App "
+            font_size: 28
+            bold: True
+            halign: "center"
+            color: 1, 0, 1, 1   
+            size_hint_y: None
+            height: 80
+
+        Label:
+            text: "Clique abaixo para continuar"
+            font_size: 20
+            halign: "center"
+            color: 0.5, 0, 0.5, 1  
+
+        Button:
+            text: "Ir para Conteúdo"
+            size_hint_y: None
+            height: 60
+            background_color: 1, 0.4, 0.7, 1   
+            font_size: 18
+            on_release:
+                app.root.current = "conteudo"
+
+
+<ConteudoScreen>:
+    BoxLayout:
+        orientation: "vertical"
+        padding: 30
+        spacing: 20
+
+        # Cabeçalho fixo
+        Label:
+            text: " seja bem vindoo "
+            font_size: 28
+            bold: True
+            halign: "center"
+            color: 0.2, 0.6, 1, 1   
+            size_hint_y: None
+            height: 80
+
+        Label:
+            text: "oiee!"
+            font_size: 20
+            halign: "center"
+            color: 0, 0, 0, 1  
+
+        Button:
+            text: "Voltar"
+            size_hint_y: None
+            height: 60
+            background_color: 0.8, 0, 0.8, 1   
+            font_size: 18
+            on_release:
+                app.root.current = "boasvindas"
